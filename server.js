@@ -1,22 +1,3 @@
-// const express = require('express');
-
-// const app = express();
-// const PORT = 3000;
-
-// const studentRoutes = require('./routes/studentRoutes');
-
-// app.use(express.json());
-
-// app.get('/', (req, res) => {
-//     res.send('Welcome to Student Management API');
-// });
-
-// // Student routes
-// app.use('/api/students', studentRoutes);
-
-// app.listen(PORT, () => {
-//     console.log(`Server running at http://localhost:${PORT}`);
-// });
 
 const express = require('express');
 require('dotenv').config();
