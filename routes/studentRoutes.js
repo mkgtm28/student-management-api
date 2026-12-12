@@ -17,10 +17,6 @@ router.get('/:id', studentController.getStudentById);
 
 router.post('/', validateStudent, studentController.addStudent);
 router.put('/:id', validateStudent, studentController.updateStudent);
-router.delete(
-    "/:id",
-    authorizeRoles("admin"),
-    deleteStudent
-);
+router.delete("/:id", authorizeRoles("admin"), studentController.deleteStudent );
 
 module.exports = router;
